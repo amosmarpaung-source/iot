@@ -27,3 +27,12 @@ Sistem pendeteksi kebocoran gas berbasis **Arduino Uno** menggunakan sensor **MQ
 | | `SCL` | `A5` |
 | **Buzzer** | `+` (Positif) | `D12` |
 | | `-` (Negatif) | `GND` |
+## Foto Rangkaian & Komponen
+![Rangkaian Alat 1](images/1.jpeg)
+![Rangkaian Alat 2](images/2.jpeg)
+![Komponen 3](images/3.jpeg)
+![Komponen 4](images/4.jpeg)
+![Komponen 5](images/5.jpeg)
+![Komponen 6](images/6.jpeg)
+![Dokumentasi 7](images/7.jpeg)
+![Dokumentasi 8](images/8.jpeg)
